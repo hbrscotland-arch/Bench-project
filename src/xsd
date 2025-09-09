@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>Postman Title Update</title>
+    <id>tag:hbr.org,1922-01-01:201207.337853-R1007B</id>
+    <link rel="alternate" type="text/html" href="http://hbr.org" />
+    <link rel="self" type="application/atom+xml" href="https://wp.qa.hbr.org/atom-api/post/337853" />
+    <updated>2022-09-23T10:58:52Z</updated>
+    <entry>
+        <article-type>Features</article-type>
+        <title>Postman Title Update</title>
+        <id>tag:hbr.org,1922-01-01:201207.337853-R1007B</id>
+        <reprint-id>R1007B</reprint-id>
+        <issue-title>July&#8211;August 2010</issue-title>
+        <issue-id>BR1007</issue-id>
+        <link rel="alternate" type="text/html" href="/2012/07/test-post-how-will-you-measure-your-life" />
+        <updated>2022-09-23T10:58:52Z</updated>
+        <published>2012-07-01T04:00:00Z</published>
+        <styles>has-dropcap</styles>
+        <summary>
+            <![CDATA[<p>Don&#8217;t reserve your best business thinking for your career.</p>
+]]>
+        </summary>
+        <author>
+            <name>Clayton M. Christensen</name>
+            <bio>
+                <![CDATA[Clayton M. Christensen was the Kim B. Clark Professor of Business Administration at Harvard Business School and a frequent contributor to Harvard Business Review.]]>
+            </bio>
+            <uri>https://wp.qa.hbr.org/wp-content/uploads/2009/01/110-Clayton_Christensen.jpg</uri>
+        </author>
+        <primary-editor>219</primary-editor>
+        <article-editor>219</article-editor>
+        <hero-resource-type>Image</hero-resource-type>
+        <category scheme="http://hbr.org/categorization/hbp-subject" term="391696" label="Personal ethics" />
+        <category scheme="http://hbr.org/categorization/hbp-subject" term="391700" label="Personal strategy and style" />
+        <category scheme="http://hbr.org/categorization/hbp-subject" term="391694" label="Personal purpose and values" />
+        <category scheme="http://hbr.org/categorization/hbp-subject" term="391656" label="Managing yourself" />
+        <category scheme="http://hbr.org/categorization/editorialDistinction" term="236869" label="HBR Bestseller" />
+        <category scheme="http://hbr.org/categorization/editorTags" term="filtered-html" label="Filtered HTML"/>
+        <category scheme="http://hbr.org/categorization/editorTags" term="import-notice" label="Import Notice"/>
+        <category scheme="http://hbr.org/categorization/editorTags" term="taxo2021" label="taxo2021"/>
+        <category scheme="http://hbr.org/categorization/contentType" term="110000" label="Magazine Article"/>
+        <subscriber-only>true</subscriber-only>
+        <word-count>3852</word-count>
+        <content type="html" src="https://wp.qa.hbr.org/?p=337853&#038;preview=1">
+            <![CDATA[<div class="editorial-note"><p class="hbr-100 mbn"><em>Editor&#8217;s note (2010): When the members of the class of 2010 entered business school, the economy was strong and their post-graduation ambitions could be limitless. Just a few weeks later, the economy went into a tailspin. They&#8217;ve spent the past two years recalibrating their worldview and their definition of success.</em></p><p><em>The students seem highly aware of how the world has changed (as the sampling of views in this article shows). In the spring, Harvard Business School&#8217;s graduating class asked HBS professor Clay Christensen to address them&#8212;but not on how to apply his principles and thinking to their post-HBS careers. The students wanted to know how to apply them to their personal lives. He shared with them a set of guidelines that have helped him find meaning in his own life. Though Christensen&#8217;s thinking comes from his deep religious faith, we believe that these are strategies anyone can use. And so we asked him to share them with the readers of HBR.</em></p><p>This is for test</p></div><p>Before I published <a href="http://hbr.org/product/innovator-s-dilemma-when-new-technologies-cause-gr/an/5851-HBK-ENG" target="-new" rel="noopener noreferrer"><em>The Innovator&#8217;s Dilemma</em></a>, I got a call from Andrew Grove, then the chairman of Intel. He had read one of my early papers about disruptive technology, and he asked if I could talk to his direct reports and explain my research and what it implied for Intel. Excited, I flew to Silicon Valley and showed up at the appointed time, only to have Grove say, &#8220;Look, stuff has happened. We have only 10 minutes for you. Tell us what your model of disruption means for Intel.&#8221; I said that I couldn&#8217;t&#8212;that I needed a full 30 minutes to explain the model, because only with it as context would any comments about Intel make sense. Ten minutes into my explanation, Grove interrupted: &#8220;Look, I&#8217;ve got your model. Just tell us what it means for Intel.&#8221;</p><p>I insisted that I needed 10 more minutes to describe how the process of disruption had worked its way through a very different industry, steel, so that he and his team could understand how disruption worked. I told the story of how Nucor and other steel minimills had begun by attacking the lowest end of the market&#8212;steel reinforcing bars, or rebar&#8212;and later moved up toward the high end, undercutting the traditional steel mills.</p><p>When I finished the minimill story, Grove said, &#8220;OK, I get it. What it means for Intel is&#8230;,&#8221; and then went on to articulate what would become the company&#8217;s strategy for going to the bottom of the market to launch the Celeron processor.</p><article-promo class="article-promo promo--right"><hbr-component type="promo" is-insight="insight-center" title="Celebrating a Century of HBR" dek="12 of our all-time favorite articles" cta-text="" href="/insight-center/celebrating-a-century-of-hbr"></hbr-component></article-promo><p>I&#8217;ve thought about that a million times since. If I had been suckered into telling Andy Grove what he should think about the microprocessor business, I&#8217;d have been killed. But instead of telling him what to think, I taught him how to think&#8212;and then he reached what I felt was the correct decision on his own.</p><p>That experience had a profound influence on me. When people ask what I think they should do, I rarely answer their question directly. Instead, I run the question aloud through one of my models. I&#8217;ll describe how the process in the model worked its way through an industry quite different from their own. And then, more often than not, they&#8217;ll say, &#8220;OK, I get it.&#8221; And they&#8217;ll answer their own question more insightfully than I could have.</p><p>&#160;</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu nulla eu augue vulputate cursus. Integer eu odio vel ipsum tristique vestibulum. Nunc vitae feugiat ipsum. Sed imperdiet ex quis sapien iaculis pharetra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla mattis diam nisi, non dapibus urna cursus id. In venenatis vitae lorem sit amet fermentum. Vestibulum feugiat, lorem ac facilisis venenatis, nulla nisl facilisis orci, non porttitor ex nisi in orci. Nunc dignissim lorem vel nunc eleifend, eu porttitor mi molestie. Pellentesque egestas libero in ligula pulvinar varius.</p><p>&#160;</p><article-sidebar class="sidebar--carousel"><div class="sidebar--carousel-header"><span class="slug">Test Post Carousel- Premium Article</span><h4 class="sidebar-title">Test Post Carousel- Premium Article</h4></div><div class="sidebar--carousel-swiper"><div class="slide active"><div class="slide-context full-card"><figure class="alignnone"><a href="https://wp.qa.hbr.org/wp-content/uploads/2022/09/Sep22_12_1200344090.jpeg"><img aria-describedby="caption-attachment-0" src="https://wp.qa.hbr.org/wp-content/uploads/2022/09/Sep22_12_1200344090-300x169.jpeg" sizes="(min-width: 48em) 55.7291667vw, 97.3924381vw"  alt="" title="Sep22_12_1200344090" width="300" height="169" class="size-medium wp-image-0 alignnone" /></a></figure>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu nulla eu augue vulputate cursus. Integer eu odio vel ipsum tristique vestibulum. Nunc vitae feugiat ipsum. Sed imperdiet ex quis sapien iaculis pharetra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla mattis diam nisi, non dapibus urna cursus id. In venenatis vitae lorem sit amet fermentum. Vestibulum feugiat, lorem ac facilisis venenatis, nulla nisl facilisis orci, non porttitor ex nisi in orci. Nunc dignissim lorem vel nunc eleifend, eu porttitor mi molestie. Pellentesque egestas libero in ligula pulvinar varius.    </div></div><div class="slide "><div class="slide-context only-text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu nulla eu augue vulputate cursus. Integer eu odio vel ipsum tristique vestibulum. Nunc vitae feugiat ipsum. Sed imperdiet ex quis sapien iaculis pharetra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla mattis diam nisi, non dapibus urna cursus id. In venenatis vitae lorem sit amet fermentum. Vestibulum feugiat, lorem ac facilisis venenatis, nulla nisl facilisis orci, non porttitor ex nisi in orci. Nunc dignissim lorem vel nunc eleifend, eu porttitor mi molestie. Pellentesque egestas libero in ligula pulvinar varius.    </div></div>
+   </div><div class="sidebar--carousel-controls"><nav aria-controls="storyline-context-container" class="sidebar--carousel-controls-buttons"><span id="prev" class="nav-button arrow-left disabled" role="button" aria-label="Previous card" aria-disabled="true" tabindex="-1"><svg class="icon"><use xlink:href="/resources/css/images/hbr-icons.svg#caret-thicker"></use></svg>
+         </span><span id="next" class="nav-button arrow-right" role="button" aria-label="Next card" aria-disabled="false" tabindex="0"><svg class="icon"><use xlink:href="/resources/css/images/hbr-icons.svg#caret-thicker"></use></svg>
+         </span>
+      </nav>
+   </div></article-sidebar><p>&#160;</p><p>My class at HBS is structured to help my students understand what good management theory is and how it is built. To that backbone I attach different models or theories that help students think about the various dimensions of a general manager&#8217;s job in stimulating innovation and growth. In each session we look at one company through the lenses of those theories&#8212;using them to explain how the company got into its situation and to examine what managerial actions will yield the needed results.</p><p>On the last day of class, I ask my students to turn those theoretical lenses on themselves, to find cogent answers to three questions: First, how can I be sure that I&#8217;ll be happy in my career? Second, how can I be sure that my relationships with my spouse and my family become an enduring source of happiness? Third, how can I be sure I&#8217;ll stay out of jail? Though the last question sounds lighthearted, it&#8217;s not. Two of the 32 people in my Rhodes scholar class spent time in jail. Jeff Skilling of Enron fame was a classmate of mine at HBS. These were good guys&#8212;but something in their lives sent them off in the wrong direction.</p><div class="article-callout"><div class="callout-contents"><p>Doing deals doesn&#8217;t yield the deep rewards that come from building up people.</p></div></div><p>As the students discuss the answers to these questions, I open my own life to them as a case study of sorts, to illustrate how they can use the theories from our course to guide their life decisions.</p><p>One of the theories that gives great insight on the first question&#8212;how to be sure we find happiness in our careers&#8212;is from Frederick Herzberg, who asserts that the powerful motivator in our lives isn&#8217;t money; it&#8217;s the opportunity to learn, grow in responsibilities, contribute to others, and be recognized for achievements. I tell the students about a vision of sorts I had while I was running the company I founded before becoming an academic. In my mind&#8217;s eye I saw one of my managers leave for work one morning with a relatively strong level of self-esteem. Then I pictured her driving home to her family 10 hours later, feeling unappreciated, frustrated, underutilized, and demeaned. I imagined how profoundly her lowered self-esteem affected the way she interacted with her children. The vision in my mind then fast-forwarded to another day, when she drove home with greater self-esteem&#8212;feeling that she had learned a lot, been recognized for achieving valuable things, and played a significant role in the success of some important initiatives. I then imagined how positively that affected her as a spouse and a parent. My conclusion: Management is the most noble of professions if it&#8217;s practiced well. No other occupation offers as many ways to help others learn and grow, take responsibility and be recognized for achievement, and contribute to the success of a team. More and more MBA students come to school thinking that a career in business means buying, selling, and investing in companies. That&#8217;s unfortunate. Doing deals doesn&#8217;t yield the deep rewards that come from building up people.</p><p>I want students to leave my classroom knowing that.</p><h2>Create a Strategy for Your Life</h2><p>A theory that is helpful in answering the second question&#8212;How can I ensure that my relationship with my family proves to be an enduring source of happiness?&#8212;concerns how strategy is defined and implemented. Its primary insight is that a company&#8217;s strategy is determined by the types of initiatives that management invests in. If a company&#8217;s resource allocation process is not managed masterfully, what emerges from it can be very different from what management intended. Because companies&#8217; decision-making systems are designed to steer investments to initiatives that offer the most tangible and immediate returns, companies shortchange investments in initiatives that are crucial to their long-term strategies.</p><p>Over the years I&#8217;ve watched the fates of my HBS classmates from 1979 unfold; I&#8217;ve seen more and more of them come to reunions unhappy, divorced, and alienated from their children. I can guarantee you that not a single one of them graduated with the deliberate strategy of getting divorced and raising children who would become estranged from them. And yet a shocking number of them implemented that strategy. The reason? They didn&#8217;t keep the purpose of their lives front and center as they decided how to spend their time, talents, and energy.</p><p>It&#8217;s quite startling that a significant fraction of the 900 students that HBS draws each year from the world&#8217;s best have given little thought to the purpose of their lives. I tell the students that HBS might be one of their last chances to reflect deeply on that question. If they think that they&#8217;ll have more time and energy to reflect later, they&#8217;re nuts, because life only gets more demanding: You take on a mortgage; you&#8217;re working 70 hours a week; you have a spouse and children.</p><p>For me, having a clear purpose in my life has been essential. But it was something I had to think long and hard about before I understood it. When I was a Rhodes scholar, I was in a very demanding academic program, trying to cram an extra year&#8217;s worth of work into my time at Oxford. I decided to spend an hour every night reading, thinking, and praying about why God put me on this earth. That was a very challenging commitment to keep, because every hour I spent doing that, I wasn&#8217;t studying applied econometrics. I was conflicted about whether I could really afford to take that time away from my studies, but I stuck with it&#8212;and ultimately figured out the purpose of my life.</p><p>Had I instead spent that hour each day learning the latest techniques for mastering the problems of autocorrelation in regression analysis, I would have badly misspent my life. I apply the tools of econometrics a few times a year, but I apply my knowledge of the purpose of my life every day. It&#8217;s the single most useful thing I&#8217;ve ever learned. I promise my students that if they take the time to figure out their life purpose, they&#8217;ll look back on it as the most important thing they discovered at HBS. If they don&#8217;t figure it out, they will just sail off without a rudder and get buffeted in the very rough seas of life. Clarity about their purpose will trump knowledge of activity-based costing, balanced scorecards, core competence, disruptive innovation, the four Ps, and the five forces.</p><p>My purpose grew out of my religious faith, but faith isn&#8217;t the only thing that gives people direction. For example, one of my former students decided that his purpose was to bring honesty and economic prosperity to his country and to raise children who were as capably committed to this cause, and to each other, as he was. His purpose is focused on family and others&#8212;as mine is.
+<!--more-->
+</p>
+<p>The choice and successful pursuit of a profession is but one tool for achieving your purpose. But without a purpose, life can become hollow.</p>
+<h2>Allocate Your Resources</h2>
+<p>Your decisions about allocating your personal time, energy, and talent ultimately shape your life&#8217;s strategy.</p>
+<p>I have a bunch of &#8220;businesses&#8221; that compete for these resources: I&#8217;m trying to have a rewarding relationship with my wife, raise great kids, contribute to my community, succeed in my career, contribute to my church, and so on. And I have exactly the same problem that a corporation does. I have a limited amount of time and energy and talent. How much do I devote to each of these pursuits?</p>
+<p>Allocation choices can make your life turn out to be very different from what you intended. Sometimes that&#8217;s good: Opportunities that you never planned for emerge. But if you misinvest your resources, the outcome can be bad. As I think about my former classmates who inadvertently invested for lives of hollow unhappiness, I can&#8217;t help believing that their troubles relate right back to a short-term perspective.</p>
+<p>When people who have a high need for achievement&#8212;and that includes all Harvard Business School graduates&#8212;have an extra half hour of time or an extra ounce of energy, they&#8217;ll unconsciously allocate it to activities that yield the most tangible accomplishments. And our careers provide the most concrete evidence that we&#8217;re moving forward. You ship a product, finish a design, complete a presentation, close a sale, teach a class, publish a paper, get paid, get promoted. In contrast, investing time and energy in your relationship with your spouse and children typically doesn&#8217;t offer that same immediate sense of achievement. Kids misbehave every day. It&#8217;s really not until 20 years down the road that you can put your hands on your hips and say, &#8220;I raised a good son or a good daughter.&#8221; You can neglect your relationship with your spouse, and on a day-to-day basis, it doesn&#8217;t seem as if things are deteriorating. People who are driven to excel have this unconscious propensity to underinvest in their families and overinvest in their careers&#8212;even though intimate and loving relationships with their families are the most powerful and enduring source of happiness.</p>
+<p>If you study the root causes of business disasters, over and over you&#8217;ll find this predisposition toward endeavors that offer immediate gratification. If you look at personal lives through that lens, you&#8217;ll see the same stunning and sobering pattern: people allocating fewer and fewer resources to the things they would have once said mattered most.</p>
+<h2>Create a Culture</h2>
+<p>There&#8217;s an important model in our class called the Tools of Cooperation, which basically says that being a visionary manager isn&#8217;t all it&#8217;s cracked up to be. It&#8217;s one thing to see into the foggy future with acuity and chart the course corrections that the company must make. But it&#8217;s quite another to persuade employees who might not see the changes ahead to line up and work cooperatively to take the company in that new direction. Knowing what tools to wield to elicit the needed cooperation is a critical managerial skill.</p>
+<article-promo class="article-promo promo--half">
+    <h4 class="promo-title">This article also appears in:</h4>
+    <div class="promo-contents">
+        <ul>
+            <li>
+                <div class="overflow-auto">
+                    <figure class="left product-thumb">
+                        <img src="http://wp.qa.hbr.org/wp-content/uploads/2015/12/15003_500.png">
+                        </figure>
+                        <div class="product-thumb-margin">
+                            <h6 class="hed mbs">
+                                <a href="https://www1.qa.hbr.org/product/the-clayton-m-christensen-reader/15003-PBK-ENG?referral=02559">The Clayton M. Christensen Reader</a>
+                            </h6>
+                            <div class="stream-item-info">
+                                <span class="topic">Strategy &#38; Innovation</span>
+                                <span class="content-type">Book</span>
+                                <ul class="byline byline-list line-height-tight">Clayton M. Christensen and Harvard Business Review</ul>
+                                <!-- author could be none, one or many. If none, delete the full line above. If many, add <li>AUTHOR</li> before final</ul> for each additional author. No spaces or commas. -->
+                                <div class="mvs">
+                                    <span class="price">24.95</span>
+                                    <add-to-cart class="add-to-cart is-inline-block"
+data-type="Digital"
+data-product-title="The Clayton M. Christensen Reader"
+data-product-major-topic="Strategy &#38; Innovation"
+data-product-author="Clayton M. Christensen and Harvard Business Review"
+data-product-price="24.95"
+data-product-image="http://wp.qa.hbr.org/wp-content/uploads/2015/12/15003_500.png"
+data-product-id="15003-PBK-ENG"
+data-product-url="https://www1.qa.hbr.org/product/the-clayton-m-christensen-reader/15003-PBK-ENG?referral=02559"
+data-product-content-type="Book"
+data-product-format="English Paperback"
+>
+                                        <input type="hidden" js-target="item-quantity" value="1">
+                                            <a href="#" js-target="add" class="alt-action pts mls">Add to Cart</a>
+                                        </add-to-cart>
+                                    </div>
+                                    <stream-item class="stream-item"
+data-id="15003-PBK-ENG"
+data-title="The Clayton M. Christensen Reader"
+data-url="https://www1.qa.hbr.org/product/the-clayton-m-christensen-reader/15003-PBK-ENG?referral=02559"
+data-topic="Strategy &#38; Innovation"
+data-image="http://wp.qa.hbr.org/wp-content/uploads/2015/12/15003_500.png"
+data-summary="No business can afford to ignore the theory of disruptive innovation. But the nuances of Clayton Christensen&#8217;s foundational thinking on the subject are often forgotten or misinterpreted&#8230;"
+data-authors="Clayton M. Christensen and Harvard Business Review"
+data-content-type="Book"
+data-item-selectable="false"
+data-item-activity="false">
+                                        <!-- utility -->
+                                        <ul class="stream-utility">
+                                            <li class="utility util-save">
+                                                <a href="#" js-target="save-flyout">
+                                                    <i class="icon icon-file-text-o"></i> Save
+                                                </a>
+                                            </li>
+                                            <li class="utility util-share">
+                                                <a href="#" js-target="share-flyout">
+                                                    <i class="icon icon-share-square-o"></i> Share
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </stream-item>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </article-promo>
+        <p>The theory arrays these tools along two dimensions&#8212;the extent to which members of the organization agree on what they want from their participation in the enterprise, and the extent to which they agree on what actions will produce the desired results. When there is little agreement on both axes, you have to use &#8220;power tools&#8221;&#8212;coercion, threats, punishment, and so on&#8212;to secure cooperation. Many companies start in this quadrant, which is why the founding executive team must play such an assertive role in defining what must be done and how. If employees&#8217; ways of working together to address those tasks succeed over and over, consensus begins to form. MIT&#8217;s Edgar Schein has described this process as the mechanism by which a culture is built. Ultimately, people don&#8217;t even think about whether their way of doing things yields success. They embrace priorities and follow procedures by instinct and assumption rather than by explicit decision&#8212;which means that they&#8217;ve created a culture. Culture, in compelling but unspoken ways, dictates the proven, acceptable methods by which members of the group address recurrent problems. And culture defines the priority given to different types of problems. It can be a powerful management tool.</p>
+        <p>In using this model to address the question, How can I be sure that my family becomes an enduring source of happiness?, my students quickly see that the simplest tools that parents can wield to elicit cooperation from children are power tools. But there comes a point during the teen years when power tools no longer work. At that point parents start wishing that they had begun working with their children at a very young age to build a culture at home in which children instinctively behave respectfully toward one another, obey their parents, and choose the right thing to do. Families have cultures, just as companies do. Those cultures can be built consciously or evolve inadvertently.</p>
+        <p>If you want your kids to have strong self-esteem and confidence that they can solve hard problems, those qualities won&#8217;t magically materialize in high school. You have to design them into your family&#8217;s culture&#8212;and you have to think about this very early on. Like employees, children build self-esteem by doing things that are hard and learning what works.</p>
+        <h2>Avoid the &#8220;Marginal Costs&#8221; Mistake</h2>
+        <p>We&#8217;re taught in finance and economics that in evaluating alternative investments, we should ignore sunk and fixed costs, and instead base decisions on the marginal costs and marginal revenues that each alternative entails. We learn in our course that this doctrine biases companies to leverage what they have put in place to succeed in the past, instead of guiding them to create the capabilities they&#8217;ll need in the future. If we knew the future would be exactly the same as the past, that approach would be fine. But if the future&#8217;s different&#8212;and it almost always is&#8212;then it&#8217;s the wrong thing to do.</p>
+        <p>This theory addresses the third question I discuss with my students&#8212;how to live a life of integrity (stay out of jail). Unconsciously, we often employ the marginal cost doctrine in our personal lives when we choose between right and wrong. A voice in our head says, &#8220;Look, I know that as a general rule, most people shouldn&#8217;t do this. But in this particular extenuating circumstance, just this once, it&#8217;s OK.&#8221; The marginal cost of doing something wrong &#8220;just this once&#8221; always seems alluringly low. It suckers you in, and you don&#8217;t ever look at where that path ultimately is headed and at the full costs that the choice entails. Justification for infidelity and dishonesty in all their manifestations lies in the marginal cost economics of &#8220;just this once.&#8221;</p>
+        <p>
+            <!--
+
+
+<div class="blog-video-embed"><iframe style="overflow: hidden;" src="http://hbr.org/video/embed/2193682452001" width="300" height="150" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+
+
+[hbr_brightcove id="2193682452001"]-->
+        </p>
+        <p>I&#8217;d like to share a story about how I came to understand the potential damage of &#8220;just this once&#8221; in my own life. I played on the Oxford University varsity basketball team. We worked our tails off and finished the season undefeated. The guys on the team were the best friends I&#8217;ve ever had in my life. We got to the British equivalent of the NCAA tournament&#8212;and made it to the final four. It turned out the championship game was scheduled to be played on a Sunday. I had made a personal commitment to God at age 16 that I would never play ball on Sunday. So I went to the coach and explained my problem. He was incredulous. My teammates were, too, because I was the starting center. Every one of the guys on the team came to me and said, &#8220;You&#8217;ve got to play. Can&#8217;t you break the rule just this one time?&#8221;</p>
+        <p>I&#8217;m a deeply religious man, so I went away and prayed about what I should do. I got a very clear feeling that I shouldn&#8217;t break my commitment&#8212;so I didn&#8217;t play in the championship game.</p>
+        <p>In many ways that was a small decision&#8212;involving one of several thousand Sundays in my life. In theory, surely I could have crossed over the line just that one time and then not done it again. But looking back on it, resisting the temptation whose logic was &#8220;In this extenuating circumstance, just this once, it&#8217;s OK&#8221; has proven to be one of the most important decisions of my life. Why? My life has been one unending stream of extenuating circumstances. Had I crossed the line that one time, I would have done it over and over in the years that followed.</p>
+        <p>The lesson I learned from this is that it&#8217;s easier to hold to your principles 100% of the time than it is to hold to them 98% of the time. If you give in to &#8220;just this once,&#8221; based on a marginal cost analysis, as some of my former classmates have done, you&#8217;ll regret where you end up. You&#8217;ve got to define for yourself what you stand for and draw the line in a safe place.</p>
+        <h2>Remember the Importance of Humility</h2>
+        <p>I got this insight when I was asked to teach a class on humility at Harvard College. I asked all the students to describe the most humble person they knew. One characteristic of these humble people stood out: They had a high level of self-esteem. They knew who they were, and they felt good about who they were. We also decided that humility was defined not by self-deprecating behavior or attitudes but by the esteem with which you regard others. Good behavior flows naturally from that kind of humility. For example, you would never steal from someone, because you respect that person too much. You&#8217;d never lie to someone, either.</p>
+        <article-promo class="article-promo promo--half">
+            <h4 class="promo-title">This article also appears in:</h4>
+            <div class="promo-contents">
+                <ul>
+                    <li>
+                        <div class="overflow-auto">
+                            <figure class="left product-thumb">
+                                <img src="http://wp.qa.hbr.org/wp-content/uploads/2015/07/managing-yoursefl.png">
+                                </figure>
+                                <div class="product-thumb-margin">
+                                    <h6 class="hed mbs">
+                                        <a href="https://www1.qa.hbr.org/product/hbr-s-10-must-reads-on-managing-yourself-with-bonus-article-how-will-you-measure-your-life-by-clayton-m-christensen-hbr-s-10-must-reads/12572-PBK-ENG?referral=02560">HBR&#8217;s 10 Must Reads on Managing Yourself</a>
+                                    </h6>
+                                    <div class="stream-item-info">
+                                        <span class="topic">Managing Yourself</span>
+                                        <span class="content-type">Book</span>
+                                        <ul class="byline byline-list line-height-tight"></ul>
+                                        <!-- author could be none, one or many. If none, delete the full line above. If many, add <li>AUTHOR</li> before final</ul> for each additional author. No spaces or commas. -->
+                                        <div class="mvs">
+                                            <span class="price">24.95</span>
+                                            <add-to-cart class="add-to-cart is-inline-block"
+data-type="Digital"
+data-product-title="HBR's 10 Must Reads on Managing Yourself"
+data-product-major-topic="Leadership and Managing People"
+data-product-author=""
+data-product-price="24.95"
+data-product-image="http://wp.qa.hbr.org/wp-content/uploads/2015/07/managing-yoursefl.png"
+data-product-id="12572-PBK-ENG"
+data-product-url="https://www1.qa.hbr.org/product/hbr-s-10-must-reads-on-managing-yourself-with-bonus-article-how-will-you-measure-your-life-by-clayton-m-christensen-hbr-s-10-must-reads/12572-PBK-ENG?referral=02560"
+data-product-content-type="Book"
+data-product-format="English Paperback"
+>
+                                                <input type="hidden" js-target="item-quantity" value="1">
+                                                    <a href="#" js-target="add" class="alt-action pts mls">Add to Cart</a>
+                                                </add-to-cart>
+                                            </div>
+                                            <stream-item class="stream-item"
+data-id="12572-PBK-ENG"
+data-title="HBR's 10 Must Reads on Managing Yourself"
+data-url="https://www1.qa.hbr.org/product/hbr-s-10-must-reads-on-managing-yourself-with-bonus-article-how-will-you-measure-your-life-by-clayton-m-christensen-hbr-s-10-must-reads/12572-PBK-ENG?referral=02560"
+data-topic="Leadership and Managing People"
+data-image="http://wp.qa.hbr.org/wp-content/uploads/2015/07/managing-yoursefl.png"
+data-summary="The path to your own professional success starts with&#8230;."
+data-authors=""
+data-content-type="Book"
+data-item-selectable="false"
+data-item-activity="false">
+                                                <!-- utility -->
+                                                <ul class="stream-utility">
+                                                    <li class="utility util-save">
+                                                        <a href="#" js-target="save-flyout">
+                                                            <i class="icon icon-file-text-o"></i> Save
+                                                        </a>
+                                                    </li>
+                                                    <li class="utility util-share">
+                                                        <a href="#" js-target="share-flyout">
+                                                            <i class="icon icon-share-square-o"></i> Share
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </stream-item>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article-promo>
+                <p>It&#8217;s crucial to take a sense of humility into the world. By the time you make it to a top graduate school, almost all your learning has come from people who are smarter and more experienced than you: parents, teachers, bosses. But once you&#8217;ve finished at Harvard Business School or any other top academic institution, the vast majority of people you&#8217;ll interact with on a day-to-day basis may not be smarter than you. And if your attitude is that only smarter people have something to teach you, your learning opportunities will be very limited. But if you have a humble eagerness to learn something from everybody, your learning opportunities will be unlimited. Generally, you can be humble only if you feel really good about yourself&#8212;and you want to help those around you feel really good about themselves, too. When we see people acting in an abusive, arrogant, or demeaning manner toward others, their behavior almost always is a symptom of their lack of self-esteem. They need to put someone else down to feel good about themselves.</p>
+                <h2>Choose the Right Yardstick</h2>
+                <p>This past year I was diagnosed with cancer and faced the possibility that my life would end sooner than I&#8217;d planned. Thankfully, it now looks as if I&#8217;ll be spared. But the experience has given me important insight into my life.</p>
+                <p>I have a pretty clear idea of how my ideas have generated enormous revenue for companies that have used my research; I know I&#8217;ve had a substantial impact. But as I&#8217;ve confronted this disease, it&#8217;s been interesting to see how unimportant that impact is to me now. I&#8217;ve concluded that the metric by which God will assess my life isn&#8217;t dollars but the individual people whose lives I&#8217;ve touched.</p>
+                <p>I think that&#8217;s the way it will work for us all. Don&#8217;t worry about the level of individual prominence you have achieved; worry about the individuals you have helped become better people. This is my final recommendation: Think about the metric by which your life will be judged, and make a resolution to live every day so that in the end, your life will be judged a success.</p>
+]]>
+                </content>
+            </entry>
+            <entry>
+                <article-type>Features</article-type>
+                <title>Postman Title Update</title>
+                <id>tag:hbr.org,1922-01-01:201207.337853-R1007B</id>
+                <reprint-id>R1007B</reprint-id>
+                <issue-title>July&#8211;August 2010</issue-title>
+                <issue-id>BR1007</issue-id>
+                <link rel="alternate" type="text/html" href="/2012/07/test-post-how-will-you-measure-your-life" />
+                <updated>2022-09-23T10:58:52Z</updated>
+                <published>2012-07-01T04:00:00Z</published>
+                <styles>has-dropcap</styles>
+                <summary>
+                    <![CDATA[<p>Don&#8217;t reserve your best business thinking for your career.</p>
+]]>
+                </summary>
+                <author>
+                    <name>Clayton M. Christensen</name>
+                    <bio>
+                        <![CDATA[Clayton M. Christensen was the Kim B. Clark Professor of Business Administration at Harvard Business School and a frequent contributor to Harvard Business Review.]]>
+                    </bio>
+                    <uri>https://wp.qa.hbr.org/wp-content/uploads/2009/01/110-Clayton_Christensen.jpg</uri>
+                </author>
+                <primary-editor>219</primary-editor>
+                <article-editor>219</article-editor>
+                <category scheme="http://hbr.org/categorization/hbp-subject" term="391696" label="Personal ethics" />
+                <category scheme="http://hbr.org/categorization/hbp-subject" term="391700" label="Personal strategy and style" />
+                <category scheme="http://hbr.org/categorization/hbp-subject" term="391694" label="Personal purpose and values" />
+                <category scheme="http://hbr.org/categorization/hbp-subject" term="391656" label="Managing yourself" />
+                <category scheme="http://hbr.org/categorization/editorialDistinction" term="236869" label="HBR Bestseller" />
+                <category scheme="http://hbr.org/categorization/editorTags" term="filtered-html" label="Filtered HTML"/>
+                <category scheme="http://hbr.org/categorization/editorTags" term="import-notice" label="Import Notice"/>
+                <category scheme="http://hbr.org/categorization/editorTags" term="taxo2021" label="taxo2021"/>
+                <category scheme="http://hbr.org/categorization/contentType" term="110000" label="Magazine Article"/>
+                <subscriber-only>true</subscriber-only>
+                <content type="html" src="https://wp.qa.hbr.org/?p=337853&#038;preview=1">
+                    <![CDATA[<p>Harvard Business School&#8217;s Christensen teaches aspiring MBAs how to apply management and innovation theories to build stronger companies. But he also believes that these models can help people lead better lives. In this article, he explains how, exploring questions everyone needs to ask: How can I be happy in my career? How can I be sure that my relationship with my family is an enduring source of happiness? And how can I live my life with integrity?</p><p>The answer to the first question comes from Frederick Herzberg&#8217;s assertion that the most powerful motivator isn&#8217;t money; it&#8217;s the opportunity to learn, grow in responsibilities, contribute, and be recognized. That&#8217;s why management, if practiced well, can be the noblest of occupations; no others offer as many ways to help people find those opportunities. It isn&#8217;t about buying, selling, and investing in companies, as many think.</p><p>The principles of resource allocation can help people attain happiness at home. If not managed masterfully, what emerges from a firm&#8217;s resource allocation process can be very different from the strategy management intended to follow. That&#8217;s true in life too: If you&#8217;re not guided by a clear sense of purpose, you&#8217;re likely to fritter away your time and energy on obtaining the most tangible, short-term signs of achievement, not what&#8217;s really important to you.</p><p>And just as a focus on marginal costs can cause bad corporate decisions, it can lead people astray. The marginal cost of doing something wrong &#8220;just this once&#8221; always seems alluringly low. You don&#8217;t see the end result to which that path leads. The key is to define what you stand for and draw the line in a safe place.</p>
+]]>
+                </content>
+            </entry>
+        </feed>
